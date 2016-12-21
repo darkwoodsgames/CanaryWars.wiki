@@ -1,3 +1,3 @@
 ## Magia
 
-Uma magia tem efeitos variados.
+Magias tem efeitos variados.
